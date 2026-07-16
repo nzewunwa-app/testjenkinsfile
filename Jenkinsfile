@@ -12,7 +12,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git url: "https://github.com/your-repo/your-node-app.git", branch: "main"
+                git url: "https://github.com/nzewunwa-app/testjenkinsfile.git", branch: "main"
             }
         }
 
